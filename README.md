@@ -1,2 +1,18 @@
 # ApuQuant
-Orbitrap Astral mass spectrometry driven data-independent acquisition (DIA) strategy enables deep profiling in shotgun proteomics and is increasingly adopted in single-cell proteomics (SCP). However, the high proportion of missing values reported by existing DIA software remains a bottleneck for sensitive SCP analysis. Here, we present ApuQuant, an Orbitrap Astral DIA data analysis software that performs cohort-level re-identification and quantification. In ApuQuant, we apply a contrastive learning model to Match Between Run (MBR) analysis and introduce a false discovery rate estimation algorithm to rule out false MBR results across runs within a cohort. Compared with DIA-NN and Spectronaut, ApuQuant reduced missing values from 43.45%–50.82% to nearly 1% on a technical-replicate dataset, thereby enabling ultra-sensitive data analysis. Further validation on additional datasets demonstrated that this improvement was achieved without increasing false positive results. Finally, ApuQuant was applied to an A549-single-cell proteomics dataset and showed a 39.99% increase in protein identifications, illustrating a more comprehensive characterization of proteomic heterogeneity at single-cell resolution. 
+**Please download the latest version of ApuQuant in the release area on the right.**
+
+# Overview
+ApuQuant is an Orbitrap Astral DIA data analysis software that reads identification results from existing DIA software (e.g., DIA-NN or Spectronaut) and performs cohort-level re-identification and quantitation. It recalls substantial false negatives while suppressing false positives and enables accurate and precise quantification with markedly reduced missing values for downstream differentially expressed proteins detection and bioinformatics analysis.
+
+# Demo dataset
+The demo dataset has been deposited to the ProteomeXchange Consortium (https://proteomecentral.proteomexchange.org) via the iProX partner repository. You can use the following link https://www.iprox.cn/page/project.html?id=IPX0016038000 to download Demo dataset for testing and using ApuQuant. 
+
+# Computer configuration
+RAM: 32G or higher is recommended
+
+ROM: for one raw data 10G or higher is recommended
+
+OS: Windows10 or higher
+
+# GUI Operation Usage
+Please read “Manual for ApuQuant.pdf” to learn the usage of ApuQuant after downloading and decompressing the latest version of ApuQuant.
